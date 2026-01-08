@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # Copyright 2017 Cloudbase Solutions Srl
 # All Rights Reserved.
 
